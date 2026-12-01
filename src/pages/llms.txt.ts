@@ -4,7 +4,7 @@ import { canonicalizeSlug, isPostPublished } from '../lib/publicationState.mjs';
 
 export const GET: APIRoute = async () => {
   const researchLines = [
-    '- [Kairos: Numerically Robust News Recommendation under Item Cold-Start via Cholesky-based LinUCB](https://finn-hertsch.de/research/kairos/): Explorable interactive Distill working paper presenting numerically stable LinUCB multi-armed bandits with rank-1 Cholesky updates on live streaming data. Accepted for publication at SKILL 2026 (INFORMATIK Festival Dresden).',
+    '- [Kairos: Numerisch robuste News Recommendation unter Item-Cold-Start mit Cholesky-basiertem LinUCB](https://finn-hertsch.de/research/kairos/): Explorable interactive Distill paper presenting numerically stable LinUCB multi-armed bandits with rank-1 Cholesky updates on live streaming data. Published in Studierendenkonferenz Informatik (SKILL 2026), Gesellschaft für Informatik e.V., Bonn, pp. 33–43 (DOI: 10.18420/SKILL2026_03).',
   ];
 
   const publishedPosts = await getCollection(
