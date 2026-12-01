@@ -168,6 +168,25 @@
       font-weight: 500;
     }
 
+    d-appendix pre {
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 0.9rem 1rem;
+      overflow-x: auto;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      line-height: 1.55;
+      color: var(--fg);
+      margin-top: 0.75rem;
+    }
+    d-appendix pre code {
+      font-family: inherit;
+      color: inherit;
+      background: transparent;
+      padding: 0;
+    }
+
     /* Full Dark Mode Overrides for Distill Elements */
     @media (prefers-color-scheme: dark) {
       :root {
@@ -307,6 +326,11 @@
       }
       d-appendix a {
         color: #74c0fc !important;
+      }
+      d-appendix pre {
+        background: #181818 !important;
+        border-color: #282828 !important;
+        color: #ececec !important;
       }
 
       d-bibliography {
@@ -837,7 +861,7 @@
 
     <h3>Citation</h3>
     <p>
-      Hertsch, Finn (2026): Kairos: Numerisch robuste News Recommendation unter Item-Cold-Start mit Cholesky-basiertem LinUCB. <em>Studierendenkonferenz Informatik (SKILL 2026)</em>. DOI: <a href="https://doi.org/10.18420/SKILL2026_03" target="_blank" rel="noopener noreferrer">10.18420/SKILL2026_03</a>. Bonn: Gesellschaft für Informatik e.V.. PISSN: 3052-3710. pp. 33–43. Grundlagen von KI und ML. Dresden. 23.–25. September 2026. Riechert, Thomas; Plecher, David; Hower, Walter; Porada, Ludger (ed.).
+      Hertsch, Finn (2026): Kairos: Numerisch robuste News Recommendation unter Item-Cold-Start mit Cholesky-basiertem LinUCB. <em>Studierendenkonferenz Informatik (SKILL 2026)</em>. DOI: <a href="https://doi.org/10.18420/SKILL2026_03" target="_blank" rel="noopener noreferrer">10.18420/SKILL2026_03</a>. Bonn: Gesellschaft für Informatik e.V. PISSN: 3052-3710. pp. 33–43. Grundlagen von KI und ML. Dresden. 23.–25. September 2026. Riechert, Thomas; Plecher, David; Hower, Walter; Porada, Ludger (ed.).
     </p>
     <pre><code>@incollection{hertsch2026kairos,
   author = "Hertsch, Finn",
