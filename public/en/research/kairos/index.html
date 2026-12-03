@@ -54,17 +54,6 @@
     }
   }
   </script>
-  
-  <!-- Automatic Language Detection: redirect to German if browser is German -->
-  <script>
-    (function() {
-      var browserLang = navigator.language || navigator.userLanguage || '';
-      var params = new URLSearchParams(window.location.search);
-      if (browserLang.toLowerCase().startsWith('de') && params.get('lang') !== 'en') {
-        window.location.replace('/research/kairos/?lang=de');
-      }
-    })();
-  </script>
 
   <!-- Distill Template v2 -->
   <script src="https://distill.pub/template.v2.js"></script>
@@ -605,7 +594,7 @@
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
         <span>Slides</span>
       </a>
-      <a href="/research/kairos/?lang=de" class="lang-toggle">[DE] Deutsch</a>
+      <a href="/research/kairos/" class="lang-toggle">[DE] Deutsch</a>
     </div>
   </div>
 

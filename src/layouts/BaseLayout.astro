@@ -166,24 +166,11 @@ const activeSchema = schema ?? defaultSchema;
       </>
     )}
 
-    <script is:inline define:vars={{ isBilingual }}>
+    <script is:inline>
       (function() {
-        var currentLang = document.documentElement.lang;
-        var browserLang = navigator.language || navigator.userLanguage || '';
-        var params = new URLSearchParams(window.location.search);
-        
-        if (isBilingual && currentLang === 'de' && !browserLang.toLowerCase().startsWith('de') && params.get('lang') !== 'de') {
-          var path = window.location.pathname;
-          if (!path.startsWith('/en')) {
-            var newPath = '/en' + (path === '/' ? '' : path);
-            window.location.replace(newPath);
-          }
-        }
-
         // Easter Eggs
         console.log("%c🌑 PITHOS Engine Active", "color: #ececec; background: #111; font-size: 14px; padding: 4px 8px; border-radius: 4px;");
         console.log("%c[SYS] Geometry dictates function. Mechanical sympathy dictates speed.", "font-family: monospace; color: #888;");
-        
       })();
     </script>
   </head>

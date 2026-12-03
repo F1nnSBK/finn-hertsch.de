@@ -10,6 +10,7 @@ Allow: /
 Disallow: /vault
 Disallow: /share
 Disallow: /api/
+Disallow: /cdn-cgi/
 Disallow: /cv
 Disallow: /en/cv
 

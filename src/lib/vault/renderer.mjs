@@ -126,7 +126,10 @@ function rewriteDistillPreviewHtml(
 
   const escapedBundle = bundle.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   output = output.replace(
-    new RegExp(`<a href="\\/(?:en\\/)?blog\\/${escapedBundle}\\/\\?lang=(?:en|de)" class="lang-toggle">`, 'g'),
+    new RegExp(
+      `<a href="\\/(?:en\\/)?blog\\/${escapedBundle}\\/(?:\\?lang=(?:en|de))?" class="lang-toggle">`,
+      'g'
+    ),
     `<a href="${baseRoute}?slug=${encodeURIComponent(slug)}&lang=${otherLang}" class="lang-toggle">`
   );
 
